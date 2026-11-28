@@ -1,6 +1,6 @@
 # How to Shepherd the Herd
 
-A runnable companion to [the guide and video](https://blog.slogd.net/posts/windows-image/). Rehearse one failure, one fix, and one explicit approval with two disposable local Git repositories.
+A runnable companion to [the guide and video](https://blog.slogd.net/posts/how-to-shepherd-the-herd/). Rehearse one failure, one fix, and one explicit approval with two disposable local Git repositories.
 
 **This checks a synthetic manifest.** It does not read or create a Windows image, verify bootability, start a VM, launch agents, or contact a network. The full guide shows how the same handoffs fit into Herdr and Codex. No model credentials are needed here.
 
