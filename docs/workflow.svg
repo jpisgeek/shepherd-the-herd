@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 752" role="img" aria-labelledby="title desc">
+  <title id="title">How to Shepherd the Herd: setup workflow</title>
+  <desc id="desc">An operator assigns a brief to the Codex lead. A capture worker produces a single Windows WIM. An independent reviewer tests Hyper-V and KVM profiles against the pinned candidate. Failure returns to the worker; a passing candidate still waits for exact operator approval. The lead delivers to the approved destination. Git keeps requests, candidate IDs, verdicts, approvals, and receipts.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#245960"/></marker>
+    <marker id="return" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#8b3a62"/></marker>
+  </defs>
+  <rect width="960" height="752" fill="#f6f9f9"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="46" y="64" font-size="35" font-weight="700" fill="#16252b">How to Shepherd the Herd</text>
+    <text x="47" y="95" font-size="18" fill="#425b63">One generalized Windows image, separate target profiles, one explicit release decision.</text>
+    <g fill="none" stroke="#245960" stroke-width="2.2" marker-end="url(#arrow)"><path d="M302 221V252"/><path d="M302 336V367"/><path d="M302 451V482"/><path d="M302 566V599"/></g>
+    <path d="M572 524H614V411H575" fill="none" stroke="#8b3a62" stroke-width="2" marker-end="url(#return)"/>
+    <rect x="46" y="137" width="525" height="84" rx="8" fill="#fff" stroke="#a5b8bd"/>
+    <rect x="46" y="252" width="525" height="84" rx="8" fill="#eef7f6" stroke="#9fbebb"/>
+    <rect x="46" y="367" width="525" height="84" rx="8" fill="#eef7f6" stroke="#9fbebb"/>
+    <rect x="46" y="482" width="525" height="84" rx="8" fill="#f9f1f6" stroke="#c7a9bb"/>
+    <rect x="46" y="599" width="525" height="102" rx="8" fill="#fffbef" stroke="#cbbb95"/>
+    <g font-size="21" font-weight="700" fill="#16252b">
+      <text x="66" y="170">Operator: scope the work</text>
+      <text x="66" y="286">Codex lead: dispatch a scoped worker</text>
+      <text x="66" y="401">Capture worker: one Windows WIM</text>
+      <text x="66" y="516">Independent review: test both profiles</text>
+      <text x="66" y="633">Operator approval, then delivery</text>
+    </g>
+    <g font-size="17" fill="#425b63">
+      <text x="66" y="197">Name the objective, constraints, and allowed targets.</text>
+      <text x="66" y="313">Herdr owns the terminals; hc sends short handoff messages.</text>
+      <text x="66" y="428">Unattended setup → Sysprep → offline capture and digest.</text>
+      <text x="66" y="543">Hyper-V Gen 2 / VHDX and KVM / qcow2.</text>
+      <text x="66" y="660">Approve the exact passing bundle and destination.</text>
+      <text x="66" y="684">The lead delivers and records what actually happened.</text>
+    </g>
+    <text x="615" y="468" font-size="14" fill="#8b3a62" transform="rotate(-90 615 468)">Rework</text>
+    <rect x="651" y="137" width="262" height="564" rx="8" fill="#fff" stroke="#a5b8bd"/>
+    <text x="673" y="174" font-size="23" font-weight="700" fill="#16252b">Git exchange</text>
+    <text x="673" y="203" font-size="16" fill="#425b63">The record that survives the run.</text>
+    <g font-size="17" fill="#263d44">
+      <text x="674" y="271">01  Brief and worker lease</text>
+      <text x="674" y="334">02  Candidate and WIM digest</text>
+      <text x="674" y="397">03  Review request and verdict</text>
+      <text x="674" y="460">04  Revised candidate on fail</text>
+      <text x="674" y="523">05  Exact operator approval</text>
+      <text x="674" y="586">06  Delivery and boot receipts</text>
+    </g>
+    <path d="M673 611H888" stroke="#b9c9cc"/>
+    <text x="673" y="641" font-size="15" fill="#425b63">An hc message points to a record.</text>
+    <text x="673" y="665" font-size="15" fill="#425b63">It is not the review or approval.</text>
+  </g>
+</svg>

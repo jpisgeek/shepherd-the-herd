@@ -4,6 +4,9 @@ A runnable companion to [the guide and video](https://blog.slogd.net/posts/how-t
 
 **This checks a synthetic manifest.** It does not read or create a Windows image, verify bootability, start a VM, launch agents, or contact a network. The full guide shows how the same handoffs fit into Herdr and Codex. No model credentials are needed here.
 
+- [Full technical setup guide](docs/setup.md)
+- [Standalone workflow diagram](docs/workflow.svg)
+
 ## Run the rehearsal
 
 Requires Git 2.28+ and Python 3. Run these commands from this checkout:
